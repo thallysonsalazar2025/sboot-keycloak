@@ -1,0 +1,11 @@
+package io.github.cursodsousa.sbootkeycloak;
+
+import org.springframework.boot.SpringApplication;
+import org.springframework.boot.autoconfigure.SpringBootApplication;
+
+@SpringBootApplication
+public class SbootKeycloakApplication {
+	static void main(String[] args) {
+		SpringApplication.run(SbootKeycloakApplication.class, args);
+	}
+}
