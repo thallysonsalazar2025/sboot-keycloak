@@ -1,6 +1,6 @@
 services:
   keycloak:
-    image: quay.io/keycloak/keycloak:26.4.6
+    image: quay.io/keycloak/keycloak:26.5.2
     command: start-dev
     ports:
       - "28080:8080"
@@ -8,4 +8,9 @@ services:
       KEYCLOAK_ADMIN: admin
       KEYCLOAK_ADMIN_PASSWORD: admin
 
-:
+  api:
+    build: .
+    ports:
+      - "8080:8080"
+    depends_on:
+      - keycloak
